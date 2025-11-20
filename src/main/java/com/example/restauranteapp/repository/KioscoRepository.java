@@ -1,4 +1,9 @@
 package com.example.restauranteapp.repository;
 
-public interface KioscoRepository {
+
+import com.example.restauranteapp.entity.Kiosco;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface KioscoRepository extends JpaRepository<Kiosco, Integer> {
+
 }
